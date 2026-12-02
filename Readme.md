@@ -7,9 +7,9 @@
 | Keterangan | Detail |
 | :--- | :--- |
 | **Judul Aplikasi** | `[Nama Aplikasi]` |
-| **Nama Siswa** |  I Made Budi¹ *(Ketua / Database & Backend) |
-|  | Ni Luh Sari² *(Anggota / UI & Dokumentasi) |
-|  | Komang Adi² *(Anggota / Logika OOP & Testing)  | 
+| **Nama Siswa** |  `[I Made Budi¹ (Ketua / Database & Backend)]` |
+|  | `[Ni Luh Sari² (Anggota / UI & Dokumentasi)]` |
+|  | `[Komang Adi² (Anggota / Logika OOP & Testing)]`  | 
 | **Kelas / Konsentrasi** | `[Kelas, misal: XI PPLG 1 - Pengembangan Perangkat Lunak dan Gim]` |
 | **Mata Pelajaran** | `Basis Data & Pemrograman Berbasis Teks, Grafis, dan Multimedia (Java)` |
 | **Periode Pengerjaan** | `[Tanggal Mulai] s.d. [Tanggal Selesai]` |
