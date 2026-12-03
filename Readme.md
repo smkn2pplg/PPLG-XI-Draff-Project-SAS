@@ -240,7 +240,7 @@ GROUP BY u.[nama_kolom_1];
   * **90 – 100:** Sangat Baik (A)
   * **80 – 89:** Baik (B)
   * **70 – 79:** Cukup (C)
-  * **Nilai kurang dari 70:** Perlu Perbaikan / Remedial (D)
+  * **Nilai kurang dari 70:** Kurang (D)
 
 ### Lembar Penilaian Guru (Diisi Saat Evaluasi)
 
